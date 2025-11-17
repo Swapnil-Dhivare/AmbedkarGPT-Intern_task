@@ -1,0 +1,10 @@
+langchain
+chromadb
+sentence-transformers
+ollama
+ragas
+rouge-score
+nltk
+scikit-learn
+pandas
+

@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# virtual env
+venv/
+env/
+ENV/
+.pytest_cache/
+
+# caches / embedding stores
+cache_evaluation/
+eval_cache/
+*.npz
+
+# OS
+.DS_Store
+Thumbs.db
+
+# logs
+*.log
+
+# sensitive
+.env
+.env.*
+
